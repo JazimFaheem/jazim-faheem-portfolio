@@ -175,11 +175,15 @@ details[open] .more-hint .close-txt{display:inline}
 .cert-list li:first-child{border-top:0}
 .cert-list b{font-weight:700}
 .cert-list .issuer{color:var(--dim);font-size:13px;display:block}
-.status{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;white-space:nowrap;padding:4px 10px;border-radius:999px}
-.status.earned{color:#6ee7b7;border:1px solid rgba(52,211,153,.45);background:rgba(52,211,153,.08)}
-.status.expired{color:#fbbf24;border:1px solid rgba(251,191,36,.45);background:rgba(251,191,36,.07)}
-.status.progress{color:#a8cdf5;border:1px solid rgba(56,189,248,.5);background:rgba(47,125,246,.1)}
-.status.training{color:#c4b5fd;border:1px solid rgba(167,139,250,.45);background:rgba(167,139,250,.08)}
+.cert-meta{font-size:13.5px;font-weight:600;color:var(--dim);white-space:nowrap;text-align:right}
+.cert-meta.expired{color:#fbbf24}
+.spotlight{border:1px solid rgba(56,189,248,.55);background:rgba(47,125,246,.1);border-radius:12px;padding:18px 20px;margin:16px 0 8px}
+.spotlight-label{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin-bottom:12px}
+.spotlight-item{padding:12px 0;border-top:1px solid rgba(125,165,215,.18)}
+.spotlight-item:first-of-type{border-top:0;padding-top:0}
+.spotlight-item:last-child{padding-bottom:0}
+.spotlight-item b{font-size:16px;line-height:1.45}
+.spotlight-item span{display:block;color:var(--muted);font-size:14px;line-height:1.6;margin-top:3px}
 .edu-stack{display:grid;gap:20px}
 .edu .sub{color:var(--dim);font-size:14px;margin-top:6px}
 .proj-meta{color:#a8cdf5;font-size:13.5px;font-weight:700;margin-top:10px;line-height:1.55}
@@ -281,7 +285,8 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
   body{background:#fff;color:#111;padding:0}
   .hero,section{padding:24px 0;background:none;border:0}
   .reveal{opacity:1!important;transform:none!important}
-  .cap,.skill-card,.edu,.ach,.fact-card,details.card,.find-card,.avail,.portrait-card{background:#fff;border-color:#ccc;box-shadow:none;color:#111}
+  .cap,.skill-card,.edu,.ach,.fact-card,details.card,.find-card,.avail,.portrait-card,.spotlight{background:#fff;border-color:#ccc;box-shadow:none;color:#111}
+  .spotlight-item span,.cert-meta{color:#333}
   .tagline{color:#111}
   .tagline .accent{color:#1d6ae0}
   .core-expertise{color:#222}
@@ -806,19 +811,30 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
         <h3>Education</h3>
         <p class="sub">In progress — not yet completed.</p>
         <ul class="cert-list">
-          <li><span><b>Bachelor of Business and Information Technology</b><span class="issuer">Virtual University of Pakistan · 2026 – Expected 2030</span></span><span class="status progress">In Progress</span></li>
+          <li><span><b>Bachelor of Business and Information Technology</b><span class="issuer">Virtual University of Pakistan · In progress, 2026 – Expected 2030</span></span></li>
         </ul>
         <p>Degree pursued alongside full-time delivery, complementing 8+ years of hands-on cloud, Microsoft 365, and infrastructure experience.</p>
       </div>
       <div class="edu reveal">
         <h3>Training Completed</h3>
-        <p class="sub">Completed training — listed separately from earned certifications.</p>
+        <p class="sub">Spotlight training and completed training — listed separately from earned certifications.</p>
+        <div class="spotlight">
+          <p class="spotlight-label">★ Spotlight</p>
+          <div class="spotlight-item">
+            <b>PMP (Project Management Professional) — Exam Preparation / Training</b>
+            <span>Project management training and exam preparation.</span>
+          </div>
+          <div class="spotlight-item">
+            <b>Security Training</b>
+            <span>Cloud Security &amp; Microsoft Defender / Intune Security · Wazuh Security Monitoring · Cybersecurity</span>
+          </div>
+        </div>
         <ul class="cert-list">
-          <li><span><b>AWS Partner Accreditation (Technical)</b></span><span class="status training">Training Completed</span></li>
-          <li><span><b>Git Versioning Control System</b></span><span class="status training">Training Completed</span></li>
-          <li><span><b>Python for Everybody</b></span><span class="status training">Training Completed</span></li>
-          <li><span><b>Mastering SQL Server</b></span><span class="status training">Training Completed</span></li>
-          <li><span><b>Google Technical Support Fundamentals</b></span><span class="status training">Training Completed</span></li>
+          <li><span><b>AWS Partner Accreditation (Technical)</b></span></li>
+          <li><span><b>Git Versioning Control System</b></span></li>
+          <li><span><b>Python for Everybody</b></span></li>
+          <li><span><b>Mastering SQL Server</b></span></li>
+          <li><span><b>Google Technical Support Fundamentals</b></span></li>
         </ul>
       </div>
       </div>
@@ -826,14 +842,14 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
         <h3>Certifications</h3>
         <p class="sub">Earned credentials, with expired credentials labelled expired.</p>
         <ul class="cert-list">
-          <li><span><b>Cybersecurity Business Professional (beta)</b></span><span class="status earned">Earned Jul 2026</span></li>
-          <li><span><b>Azure Fundamentals (AZ-900)</b><span class="issuer">Microsoft</span></span><span class="status earned">Earned Jul 2022</span></li>
-          <li><span><b>AWS Cloud Practitioner</b><span class="issuer">Amazon Web Services</span></span><span class="status earned">Earned Aug 2022</span></li>
-          <li><span><b>Fortinet NSE Level 1: Certified Associate</b><span class="issuer">Fortinet</span></span><span class="status earned">Earned Jun 2021</span></li>
-          <li><span><b>Sherdil DevOps Fundamentals (SH-109)</b><span class="issuer">Sherdil</span></span><span class="status earned">Earned</span></li>
-          <li><span><b>Azure Administrator Associate</b><span class="issuer">Microsoft · earned Sep 2023</span></span><span class="status expired">Expired Oct 2024</span></li>
-          <li><span><b>Azure Network Engineer Associate</b><span class="issuer">Microsoft · earned Dec 2023</span></span><span class="status expired">Expired Dec 2024</span></li>
-          <li><span><b>Azure Data Engineer Associate</b><span class="issuer">Microsoft · earned Dec 2023</span></span><span class="status expired">Expired Dec 2025</span></li>
+          <li><span><b>Cybersecurity Business Professional (beta)</b></span><span class="cert-meta">Earned Jul 2026</span></li>
+          <li><span><b>Azure Fundamentals (AZ-900)</b><span class="issuer">Microsoft</span></span><span class="cert-meta">Earned Jul 2022</span></li>
+          <li><span><b>AWS Cloud Practitioner</b><span class="issuer">Amazon Web Services</span></span><span class="cert-meta">Earned Aug 2022</span></li>
+          <li><span><b>Fortinet NSE Level 1: Certified Associate</b><span class="issuer">Fortinet</span></span><span class="cert-meta">Earned Jun 2021</span></li>
+          <li><span><b>Sherdil DevOps Fundamentals (SH-109)</b><span class="issuer">Sherdil</span></span><span class="cert-meta">Earned</span></li>
+          <li><span><b>Azure Administrator Associate</b><span class="issuer">Microsoft · earned Sep 2023</span></span><span class="cert-meta expired">Expired Oct 2024</span></li>
+          <li><span><b>Azure Network Engineer Associate</b><span class="issuer">Microsoft · earned Dec 2023</span></span><span class="cert-meta expired">Expired Dec 2024</span></li>
+          <li><span><b>Azure Data Engineer Associate</b><span class="issuer">Microsoft · earned Dec 2023</span></span><span class="cert-meta expired">Expired Dec 2025</span></li>
         </ul>
         <p class="training-note">Credential verification links are available on request.</p>
       </div>
