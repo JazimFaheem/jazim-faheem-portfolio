@@ -271,7 +271,7 @@ export default function Home() {
           <p className="section-kicker">06 / CONTACT</p>
           <h2>Have a technology challenge to solve?</h2>
           <p>For cloud, infrastructure, Microsoft 365, or consulting opportunities, let&apos;s start a conversation.</p>
-          <a className="button button-primary" href="mailto:jazimfaheem1@outlook.com"> <Mail size={17} /> Email me <ArrowUpRight size={17} /></a>
+          <a className="button button-primary" href="mailto:jazimfaheem1@gmail.com"> <Mail size={17} /> Email me <ArrowUpRight size={17} /></a>
           <div className="contact-foot">
             <span>JAZIM FAHEEM</span>
             <span>Cloud • Infrastructure • Consulting</span>
@@ -283,7 +283,7 @@ export default function Home() {
         <a className="brand" href="#home"><span className="brand-mark">JF</span><span>JAZIM FAHEEM<span className="brand-dot">.</span></span></a>
         <p>© {new Date().getFullYear()} Jazim Faheem. Built with clarity and purpose.</p>
         <div className="footer-links">
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
+          <a href="https://www.linkedin.com/in/jazim-faheem-009238134/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={17} /></a>
           <a href="https://github.com/JazimFaheem" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={17} /></a>
         </div>
       </footer>
