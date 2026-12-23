@@ -176,7 +176,7 @@ details[open] .more-hint .close-txt{display:inline}
 .cert-list b{font-weight:700}
 .cert-list .issuer{color:var(--dim);font-size:13px;display:block}
 .cert-meta{font-size:13.5px;font-weight:600;color:var(--dim);white-space:nowrap;text-align:right}
-.cert-meta.expired{color:#fbbf24}
+.cert-meta.expired{color:var(--dim);font-weight:500}
 .spotlight{border:1px solid rgba(56,189,248,.55);background:rgba(47,125,246,.1);border-radius:12px;padding:18px 20px;margin:16px 0 8px}
 .spotlight-label{font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);margin-bottom:12px}
 .spotlight-item{padding:12px 0;border-top:1px solid rgba(125,165,215,.18)}
@@ -353,7 +353,6 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
         </figure>
         <div class="portrait-card">
           <b>Technical Project Manager — EstCloud OU</b>
-          <span>Microsoft Tier 1 Partner</span>
           <span>Karachi, Pakistan (PKT, UTC+5) · Teams of 5–8 · Budgets up to $50K</span>
         </div>
       </div>
@@ -369,7 +368,7 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
     </div>
     <div class="about-grid">
       <div class="body reveal">
-        <p>I&rsquo;m a cloud and technical delivery professional with 8+ years across cloud operations, Microsoft 365, identity, and enterprise IT — currently a Technical Project Manager at EstCloud OU, a Microsoft Tier 1 Partner, delivering for multiple customers. My background is hands-on: Azure infrastructure, Azure and AWS security assessments, Microsoft 365, Entra ID, Intune and Defender, networking, and GitHub Actions CI/CD deployment.</p>
+        <p>I&rsquo;m a cloud and technical delivery professional with 8+ years across cloud operations, Microsoft 365, identity, and enterprise IT — currently a Technical Project Manager at EstCloud OU, delivering for multiple customers. My background is hands-on: Azure infrastructure, Azure and AWS security assessments, Microsoft 365, Entra ID, Intune and Defender, networking, and GitHub Actions CI/CD deployment.</p>
         <p>That engineering base shapes how I deliver. I troubleshoot enterprise problems at the root cause — a WAF rule blocking legitimate traffic, a hybrid identity sync error, a device that will not enroll — then plan the fix around users: pilot first, hypercare next, department by department, so services stay reliable while they change.</p>
         <p>Customers get one accountable owner for scope, timelines, budgets up to $50K, teams of 5–8, risks, and sign-off — and an engineer who can explain the technical detail behind every status update.</p>
       </div>
@@ -533,7 +532,7 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
             <span class="sum-row">
               <span class="sum-main">
                 <span class="job-title">Technical Project Manager</span><br>
-                <span class="job-co">EstCloud OU — Microsoft Tier 1 Partner</span>
+                <span class="job-co">EstCloud OU</span>
                 <span class="job-meta" style="display:block">November 2025 – Present · Remote, multiple customers</span>
                 <span class="job-scope" style="display:block">Own end-to-end delivery of cloud transformation and digital workplace projects for 500+ users — kickoff to sign-off, teams of 5–8, budgets up to $50K.</span>
                 <span class="more-hint" style="display:block"><span class="open-txt">Show responsibilities +</span><span class="close-txt">Hide responsibilities −</span></span>
@@ -790,6 +789,33 @@ footer{border-top:1px solid rgba(125,165,215,.12);padding:40px 0 32px;background
               <dt>Outcome</dt><dd><b>Push → production, automated</b>, with rollback available on every release.</dd>
             </dl>
             <div class="mini-tags"><span>GitHub Actions</span><span>CI/CD</span><span>Azure App Service</span><span>Rollback</span></div>
+          </div>
+        </details>
+      </article>
+
+      <article class="proj reveal">
+        <details class="card">
+          <summary>
+            <span class="sum-row">
+              <span class="sum-main">
+                <span class="job-title">Identity &amp; Access Security — Conditional Access, MFA &amp; RBAC</span>
+                <span class="job-scope" style="display:block">Conditional Access, MFA, SSO, and least-privilege RBAC in Entra ID — so the right people keep access, and only that access.</span>
+                <span class="proj-meta" style="display:block">Environment: Microsoft Entra ID · Hybrid identity · Outcome: least-privilege access, reviewed and controlled</span>
+                <span class="more-hint" style="display:block"><span class="open-txt">Show case study +</span><span class="close-txt">Hide case study −</span></span>
+              </span>
+              <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <div class="card-body">
+            <dl class="case">
+              <dt>Challenge</dt><dd>Access can grow broader than a role needs, and sign-in controls can differ between on-premises and cloud services — leaving more exposure than the work requires.</dd>
+              <dt>Environment</dt><dd>Microsoft Entra ID with hybrid identity, Conditional Access policies, MFA and SSO for cloud services, and role-based access control (RBAC).</dd>
+              <dt>Contribution</dt><dd>Reviewed who had access to what, planned the Conditional Access and MFA sequence, and coordinated access reviews so excess access was removed rather than carried forward.</dd>
+              <dt>Approach</dt><dd>Access reviews first, then least-privilege RBAC so each role holds only the permissions it needs. Conditional Access with MFA/SSO was piloted before wider enforcement, so legitimate users were not locked out when controls tightened.</dd>
+              <dt>Security</dt><dd>MFA and SSO protect sign-in, Conditional Access decides who can reach what, least-privilege RBAC limits the damage if an account is compromised, and access reviews keep permissions current.</dd>
+              <dt>Outcome</dt><dd><b>Access limited to what each role needs</b>, with sign-in protected by MFA/SSO and reviews keeping it that way.</dd>
+            </dl>
+            <div class="mini-tags"><span>Entra ID</span><span>Conditional Access</span><span>MFA / SSO</span><span>RBAC</span><span>Access Reviews</span></div>
           </div>
         </details>
       </article>
